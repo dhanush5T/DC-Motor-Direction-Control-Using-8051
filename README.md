@@ -15,6 +15,7 @@ Laptop with Keil uVision software
 8. Copy the hex file to 8051 controller.
 9.Simulate the circuit in Proteus software.
 ## Program :
+```
 #include <reg51.h>
 
 sbit mp = P1^0;   // P1.0
@@ -42,6 +43,8 @@ void main(void)
         }
     }
 }
+
+```
 ## Output :
 <img width="673" height="515" alt="Screenshot 2025-11-14 140458" src="https://github.com/user-attachments/assets/b4cf3c87-dbcf-44d8-898e-615ad009758e" />
 
